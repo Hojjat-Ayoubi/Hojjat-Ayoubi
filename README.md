@@ -1,16 +1,16 @@
 <div align="center">
 
 <!-- Header Banner (Verified Working) -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:0f3d3e,100:b88a44&height=200&section=header&text=Hojjat%20Ayoubi&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=AI%20Automation%20%E2%80%A2%20Smart%20Web%20Apps%20%E2%80%A2%20Business%20Systems&descAlignY=62&descSize=17&animation=fadeIn" width="100%" alt="Hojjat Ayoubi Banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:0f3d3e,100:b88a44&height=200&section=header&text=Hojjat%20Ayoubi&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=Developer%20%E2%80%A2%20AI%20%26%20Local%20LLMs%20%E2%80%A2%20Web%20Technologies&descAlignY=62&descSize=17&animation=fadeIn" width="100%" alt="Hojjat Ayoubi Banner" />
 
-<h3><sub>Building AI-Powered Systems &nbsp;·&nbsp; Smart Booking & CRM &nbsp;·&nbsp; Local LLMs</sub></h3>
-<p><sub>ساخت سیستم‌های هوشمند جذب مشتری، نوبت‌گیری آنلاین و اتوماسیون کسب‌وکارها</sub></p>
+<h3><sub>Software Development &nbsp;·&nbsp; Artificial Intelligence &nbsp;·&nbsp; Modern Web Interfaces</sub></h3>
+<p><sub>توسعه نرم‌افزار &nbsp;·&nbsp; هوش مصنوعی و مدل‌های متن‌باز &nbsp;·&nbsp; طراحی رابط کاربری مدرن وب</sub></p>
 
 <!-- Profile Views & Status Badges (Verified Working) -->
 <p>
   <img src="https://komarev.com/ghpvc/?username=Hojjat-Ayoubi&label=Profile%20Views&color=0f3d3e&style=flat-square" alt="Profile Views" />
-  <img src="https://img.shields.io/badge/Focus-AI%20%26%20Automation-b88a44?style=flat-square" alt="Focus" />
-  <img src="https://img.shields.io/badge/Open%20to-Collaborations%20%26%20Projects-16794f?style=flat-square" alt="Open to Work" />
+  <img src="https://img.shields.io/badge/Focus-AI%20%26%20Web%20Development-b88a44?style=flat-square" alt="Focus" />
+  <img src="https://img.shields.io/badge/Open%20to-Collaborations%20%26%20Learning-16794f?style=flat-square" alt="Open to Collaborate" />
 </p>
 
 </div>
@@ -25,23 +25,23 @@
 
 **English**
 
-- 💡 Building **practical software & AI automation** that solves real business bottlenecks.
-- 🎯 Specialized in **booking funnels, CRM dashboards, anti-no-show reminders & ROI tools**.
-- 🤖 Exploring **open-source & local LLMs** (Hugging Face & LM Studio).
-- 📈 Turning everyday problems into fast, clean, scalable web products.
+- 💡 Developer focused on **modern web technologies** and **practical software engineering**.
+- 🤖 Enthusiastic about **Artificial Intelligence**, open-source models (**Hugging Face**) and **local LLMs (LM Studio)**.
+- 🎨 Crafting clean, responsive, and **mobile-first user interfaces** with attention to detail.
+- 🌱 Continuously learning new tools, debugging systems, and sharpening core programming skills.
 
 </td>
 <td width="50%" valign="top" align="right">
 
 **فارسی**
 
-طراحی و ساخت **نرم‌افزارها و اتوماسیون‌های هوش مصنوعی** برای حل مسائل واقعی کسب‌وکارها 💡
+توسعه‌دهنده علاقه‌مند به **تکنولوژی‌های مدرن وب** و **مهندسی نرم‌افزار کاربردی** 💡
 
-تمرکز روی **نوبت‌گیری آنلاین، پنل مدیریت مشتری، ضد کنسلی و محاسبه‌گر سود** 🎯
+فعال در بررسی و اجرای **هوش مصنوعی**، مدل‌های متن‌باز (**Hugging Face**) و **مدل‌های محلی (LM Studio)** 🤖
 
-فعال در حوزه **مدل‌های متن‌باز و محلی هوش مصنوعی** (Hugging Face و LM Studio) 🤖
+تمرکز روی طراحی **رابط کاربری تمیز، واکنش‌گرا و موبایل‌محور** با جزئیات دقیق 🎨
 
-تبدیل نیازهای روزمره بازار به محصولات وب مدرن، سریع و درآمدزا 📈
+در حال یادگیری مداوم ابزارهای جدید، عیب‌یابی سیستم‌ها و ارتقای مهارت‌های برنامه‌نویسی 🌱
 
 </td>
 </tr>
@@ -49,7 +49,7 @@
 
 ---
 
-### 🛠️ Tech Stack & Tools | ابزارها و مهارت‌ها
+### 🛠️ Skills & Tech Stack | مهارت‌ها و ابزارها
 
 <div align="center">
 
@@ -62,64 +62,39 @@
 
 <table>
 <tr>
-<th width="33%" align="center">🤖 AI & Automation</th>
+<th width="33%" align="center">🤖 AI & Models</th>
 <th width="33%" align="center">🌐 Web & UI/UX</th>
 <th width="33%" align="center">⚙️ Tools & Systems</th>
 </tr>
 <tr>
 <td align="center" valign="top">
 <sub>
-Hugging Face & Open-Source Models<br />
+Artificial Intelligence<br />
+Hugging Face Ecosystem<br />
 LM Studio (Local LLMs)<br />
-Workflow & Follow-up Automation<br />
-AI-Assisted Product Building
+Prompt Engineering
 </sub>
 </td>
 <td align="center" valign="top">
 <sub>
 HTML5 & Modern CSS3<br />
 JavaScript (ES6+) & Node.js<br />
-PHP Web Basics<br />
-Mobile-First & RTL App UI
+PHP Fundamentals<br />
+Responsive & RTL UI Design
 </sub>
 </td>
 <td align="center" valign="top">
 <sub>
 Git & GitHub Pages<br />
-Client-Side State (LocalStorage)<br />
-PowerShell & System Diagnostics<br />
-No-Build Static Deployment
+Browser Storage (LocalStorage)<br />
+PowerShell & Diagnostics<br />
+VS Code & Clean Architecture
 </sub>
 </td>
 </tr>
 </table>
 
 </div>
-
----
-
-### ⭐ Featured Project | پروژه برگزیده
-
-<table>
-<tr>
-<td>
-
-#### 🏥 Smart Multi-Industry Booking & Automation Suite (دموی هوشمند جذب و نوبت‌گیری)
-
-A mobile-first, white-label booking, CRM, anti-no-show automation, and ROI calculator web app designed for **Beauty Clinics, Dental Clinics, Women's Salons, and Barbershops**.
-
-| قابلیت کلیدی | توضیح |
-| :--- | :--- |
-| 🎨 **Dynamic Multi-Industry Themes** | One-click visual switch between Beauty, Dental, Salon & Barbershop |
-| 🔗 **Personalized Share Links** | Dynamic URL parameters (`?industry=...&name=...&city=...&currency=...`) |
-| 📱 **App-Like Mobile UX** | Bottom tab bar, mobile booking cards & weekly load chart |
-| 🤖 **Automation & ROI Engine** | Lead alerts, anti-no-show reminders, 5-star review flow & recall campaigns |
-
-`HTML5` &nbsp;•&nbsp; `CSS3` &nbsp;•&nbsp; `Vanilla JavaScript` &nbsp;•&nbsp; `LocalStorage` &nbsp;•&nbsp; `Responsive RTL UI`
-
-</td>
-</tr>
-</table>
 
 ---
 
