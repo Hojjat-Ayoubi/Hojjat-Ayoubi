@@ -1,0 +1,48 @@
+<svg width="420" height="252" viewBox="0 0 420 252" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="barIndigo" x1="0" y1="0" x2="260" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6366f1" />
+      <stop offset="100%" stop-color="#38bdf8" />
+    </linearGradient>
+    <linearGradient id="barGreen" x1="0" y1="0" x2="260" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#10b981" />
+      <stop offset="100%" stop-color="#22d3ee" />
+    </linearGradient>
+    <linearGradient id="barPurple" x1="0" y1="0" x2="260" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#a855f7" />
+      <stop offset="100%" stop-color="#ec4899" />
+    </linearGradient>
+    <linearGradient id="barAmber" x1="0" y1="0" x2="260" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f59e0b" />
+      <stop offset="100%" stop-color="#f472b6" />
+    </linearGradient>
+  </defs>
+
+  <rect x="0.75" y="0.75" width="418.5" height="250.5" rx="18" fill="#0d1322" stroke="#1f2a44" stroke-width="1.5" />
+  <text x="26" y="38" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#f1f5f9">Skill Focus Areas</text>
+  <text x="394" y="38" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#818cf8" text-anchor="end">Active</text>
+
+  <!-- Bar 1: Web UI -->
+  <text x="26" y="72" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#e2e8f0">HTML / CSS / Responsive RTL UI</text>
+  <text x="394" y="72" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#38bdf8" text-anchor="end">90%</text>
+  <rect x="26" y="81" width="368" height="8" rx="4" fill="#1a2338" />
+  <rect x="26" y="81" width="331" height="8" rx="4" fill="url(#barIndigo)" />
+
+  <!-- Bar 2: JS -->
+  <text x="26" y="114" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#e2e8f0">JavaScript &amp; Node.js</text>
+  <text x="394" y="114" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#34d399" text-anchor="end">85%</text>
+  <rect x="26" y="123" width="368" height="8" rx="4" fill="#1a2338" />
+  <rect x="26" y="123" width="313" height="8" rx="4" fill="url(#barGreen)" />
+
+  <!-- Bar 3: AI & Local LLMs -->
+  <text x="26" y="156" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#e2e8f0">AI, Hugging Face &amp; LM Studio</text>
+  <text x="394" y="156" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#e879f9" text-anchor="end">80%</text>
+  <rect x="26" y="165" width="368" height="8" rx="4" fill="#1a2338" />
+  <rect x="26" y="165" width="294" height="8" rx="4" fill="url(#barPurple)" />
+
+  <!-- Bar 4: Python / PHP / PowerShell -->
+  <text x="26" y="198" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#e2e8f0">Python · PHP · Git · PowerShell</text>
+  <text x="394" y="198" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#fbbf24" text-anchor="end">70%</text>
+  <rect x="26" y="207" width="368" height="8" rx="4" fill="#1a2338" />
+  <rect x="26" y="207" width="258" height="8" rx="4" fill="url(#barAmber)" />
+</svg>
