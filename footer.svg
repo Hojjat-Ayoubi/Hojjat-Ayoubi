@@ -1,0 +1,55 @@
+<svg width="960" height="168" viewBox="0 0 960 168" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="fBg" x1="0" y1="0" x2="960" y2="168" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#16142e" />
+      <stop offset="45%" stop-color="#25237a" />
+      <stop offset="80%" stop-color="#3b268f" />
+      <stop offset="100%" stop-color="#17143b" />
+    </linearGradient>
+
+    <radialGradient id="fGlowL" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(180 120) rotate(12) scale(360 140)">
+      <stop offset="0%" stop-color="#4f46e5" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#4f46e5" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="fGlowR" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(790 60) rotate(-14) scale(340 130)">
+      <stop offset="0%" stop-color="#c026d3" stop-opacity="0.32" />
+      <stop offset="100%" stop-color="#c026d3" stop-opacity="0" />
+    </radialGradient>
+
+    <pattern id="fDots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#818cf8" fill-opacity="0.14" />
+    </pattern>
+
+    <clipPath id="clipFooter">
+      <rect width="960" height="168" rx="22" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#clipFooter)">
+    <rect width="960" height="168" fill="url(#fBg)" />
+    <rect width="960" height="168" fill="url(#fDots)" />
+    <rect width="960" height="168" fill="url(#fGlowL)" />
+    <rect width="960" height="168" fill="url(#fGlowR)" />
+
+    <text x="480" y="58" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="23" font-weight="800" fill="#ffffff" text-anchor="middle">Let's build something meaningful together.</text>
+    <text x="480" y="88" font-family="Vazirmatn, Tahoma, Segoe UI, sans-serif" font-size="14" fill="#cbd5e1" text-anchor="middle">هر سیستم بزرگ با یک خط کد و یک گفت‌وگوی ساده شروع می‌شود</text>
+
+    <!-- Contact pill tags inside footer -->
+    <g transform="translate(216, 112)">
+      <rect x="0" y="0" width="124" height="30" rx="15" fill="#0f172a" fill-opacity="0.65" stroke="#6366f1" stroke-opacity="0.55" stroke-width="1" />
+      <text x="62" y="19.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#e0e7ff" text-anchor="middle">GitHub</text>
+
+      <rect x="134" y="0" width="124" height="30" rx="15" fill="#0f172a" fill-opacity="0.65" stroke="#22d3ee" stroke-opacity="0.55" stroke-width="1" />
+      <text x="196" y="19.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#cffafe" text-anchor="middle">Email</text>
+
+      <rect x="268" y="0" width="124" height="30" rx="15" fill="#0f172a" fill-opacity="0.65" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="1" />
+      <text x="330" y="19.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#e0f2fe" text-anchor="middle">Telegram</text>
+
+      <rect x="402" y="0" width="124" height="30" rx="15" fill="#0f172a" fill-opacity="0.65" stroke="#ec4899" stroke-opacity="0.55" stroke-width="1" />
+      <text x="464" y="19.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#fce7f3" text-anchor="middle">Instagram</text>
+    </g>
+  </g>
+
+  <rect x="0.75" y="0.75" width="958.5" height="166.5" rx="21.25" stroke="#4f46e5" stroke-opacity="0.45" stroke-width="1.5" />
+</svg>

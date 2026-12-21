@@ -43,21 +43,19 @@
     <rect width="960" height="256" fill="url(#glowBlue)" />
     <rect width="960" height="256" fill="url(#glowPink)" />
 
-    <!-- Right-side stylized laptop mockup matching the template -->
+    <!-- Right-side stylized laptop mockup -->
     <g transform="translate(598, 42)">
-      <!-- Glow under screen -->
       <ellipse cx="155" cy="176" rx="145" ry="18" fill="#818cf8" fill-opacity="0.22" />
-      <!-- Laptop screen frame -->
       <rect x="26" y="0" width="258" height="156" rx="12" fill="#0b1020" stroke="#6366f1" stroke-opacity="0.65" stroke-width="1.5" />
       <rect x="35" y="9" width="240" height="138" rx="7" fill="url(#screenGrad)" />
-      <!-- Screen text -->
-      <text x="155" y="62" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="800" fill="#e0e7ff" text-anchor="middle">Better Ideas.</text>
-      <text x="155" y="88" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="800" fill="#a5b4fc" text-anchor="middle">Bigger Goals.</text>
-      <text x="155" y="114" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#38bdf8" text-anchor="middle">AI  ·  LLMs  ·  Web UI</text>
-      <!-- Tiny window dots -->
+      <!-- Screen content -->
       <circle cx="48" cy="21" r="3" fill="#f472b6" />
       <circle cx="59" cy="21" r="3" fill="#fbbf24" />
       <circle cx="70" cy="21" r="3" fill="#34d399" />
+      <text x="155" y="60" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="800" fill="#e0e7ff" text-anchor="middle">Clean Code.</text>
+      <text x="155" y="86" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="800" fill="#a5b4fc" text-anchor="middle">Smart Systems.</text>
+      <text x="155" y="114" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#38bdf8" text-anchor="middle">PHP · JS · Python · SQL</text>
+      <text x="155" y="133" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#94a3b8" text-anchor="middle">Birjand, Iran</text>
       <!-- Laptop base -->
       <path d="M8 158 H302 L292 170 H18 Z" fill="#1e293b" stroke="#475569" stroke-width="1" />
       <rect x="130" y="158" width="50" height="4" rx="2" fill="#475569" />
@@ -65,27 +63,27 @@
 
     <!-- Top status badge -->
     <g transform="translate(46, 36)">
-      <rect width="194" height="30" rx="15" fill="#0f172a" fill-opacity="0.62" stroke="#818cf8" stroke-opacity="0.45" stroke-width="1" />
+      <rect width="234" height="30" rx="15" fill="#0f172a" fill-opacity="0.62" stroke="#818cf8" stroke-opacity="0.45" stroke-width="1" />
       <circle cx="18" cy="15" r="4" fill="#34d399">
         <animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite" />
       </circle>
-      <text x="104" y="19.5" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#e0e7ff" text-anchor="middle">Hojjat Ayoubi  ·  Live</text>
+      <text x="124" y="19.5" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#e0e7ff" text-anchor="middle">Hojjat Ayoubi  ·  CS Student</text>
     </g>
 
     <!-- Headline -->
-    <text x="46" y="116" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="40" font-weight="800" fill="#ffffff" letter-spacing="-0.6">Build something</text>
-    <text x="46" y="160" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="40" font-weight="800" fill="#c7d2fe" letter-spacing="-0.6">amazing today.</text>
+    <text x="46" y="116" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="40" font-weight="800" fill="#ffffff" letter-spacing="-0.6">Turning ideas</text>
+    <text x="46" y="160" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="40" font-weight="800" fill="#c7d2fe" letter-spacing="-0.6">into smart code.</text>
 
     <!-- Subline -->
-    <text x="46" y="190" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="15" fill="#cbd5e1">Software Developer · AI &amp; Local LLMs · Modern Web UI</text>
+    <text x="46" y="190" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="15" fill="#cbd5e1">Software Engineering (Associate) · AI &amp; Web Developer</text>
 
-    <!-- CTA Pill + Handle -->
+    <!-- Bottom pills -->
     <g transform="translate(46, 206)">
       <rect width="166" height="32" rx="10" fill="url(#btnGrad)" />
       <text x="83" y="20.5" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#ffffff" text-anchor="middle">@Hojjat-Ayoubi  →</text>
 
-      <rect x="178" y="0" width="128" height="32" rx="10" fill="#0f172a" fill-opacity="0.6" stroke="#64748b" stroke-opacity="0.5" stroke-width="1" />
-      <text x="242" y="20.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#e2e8f0" text-anchor="middle">EN  |  FA</text>
+      <rect x="178" y="0" width="152" height="32" rx="10" fill="#0f172a" fill-opacity="0.6" stroke="#64748b" stroke-opacity="0.5" stroke-width="1" />
+      <text x="254" y="20.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#e2e8f0" text-anchor="middle">Birjand, Iran</text>
     </g>
   </g>
 

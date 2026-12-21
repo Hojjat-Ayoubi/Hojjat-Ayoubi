@@ -1,21 +1,21 @@
 <svg width="420" height="106" viewBox="0 0 420 106" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <!-- KPI 3: Streak -->
+  <!-- KPI 3: Degree -->
   <g transform="translate(0, 0)">
     <rect x="0.75" y="0.75" width="201.5" height="104.5" rx="16" fill="#0d1322" stroke="#1f2a44" stroke-width="1.5" />
     <rect x="148" y="18" width="36" height="36" rx="10" fill="#2f1f44" />
     <text x="166" y="42" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="16" fill="#c084fc" text-anchor="middle">◈</text>
-    <text x="20" y="31" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#94a3b8">Current Streak</text>
-    <text x="20" y="64" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="28" font-weight="800" fill="#ffffff">2d</text>
-    <text x="20" y="88" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#c084fc">↑ On Track</text>
+    <text x="20" y="31" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#94a3b8">Education</text>
+    <text x="20" y="62" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="20" font-weight="800" fill="#ffffff">CS Student</text>
+    <text x="20" y="88" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#c084fc">Software · Associate</text>
   </g>
 
-  <!-- KPI 4: Focus -->
+  <!-- KPI 4: Location -->
   <g transform="translate(217, 0)">
     <rect x="0.75" y="0.75" width="201.5" height="104.5" rx="16" fill="#0d1322" stroke="#1f2a44" stroke-width="1.5" />
     <rect x="148" y="18" width="36" height="36" rx="10" fill="#132e2c" />
     <text x="166" y="42" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#34d399" text-anchor="middle">✦</text>
-    <text x="20" y="31" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#94a3b8">Core Focus</text>
-    <text x="20" y="62" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="22" font-weight="800" fill="#ffffff">AI &amp; Web</text>
-    <text x="20" y="88" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#38bdf8">LLMs · Modern UI</text>
+    <text x="20" y="31" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#94a3b8">Location</text>
+    <text x="20" y="62" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="21" font-weight="800" fill="#ffffff">Birjand</text>
+    <text x="20" y="88" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#38bdf8">South Khorasan, IR</text>
   </g>
 </svg>

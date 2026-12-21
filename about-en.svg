@@ -1,17 +1,17 @@
-<svg width="420" height="210" viewBox="0 0 420 210" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <rect x="0.75" y="0.75" width="418.5" height="208.5" rx="18" fill="#0d1322" stroke="#1f2a44" stroke-width="1.5" />
+<svg width="420" height="214" viewBox="0 0 420 214" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="0.75" y="0.75" width="418.5" height="212.5" rx="18" fill="#0d1322" stroke="#1f2a44" stroke-width="1.5" />
   <rect x="24" y="22" width="110" height="26" rx="13" fill="#1e2447" stroke="#6366f1" stroke-opacity="0.45" stroke-width="1" />
   <text x="79" y="39.5" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#a5b4fc" text-anchor="middle">✦ About Me</text>
 
-  <circle cx="32" cy="78" r="3.5" fill="#6366f1" />
-  <text x="48" y="83" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5" fill="#e2e8f0">Modern web interfaces &amp; clean UI.</text>
+  <circle cx="32" cy="79" r="3.5" fill="#6366f1" />
+  <text x="48" y="84" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5" fill="#e2e8f0">Computer Software Student (Associate).</text>
 
-  <circle cx="32" cy="111" r="3.5" fill="#22d3ee" />
-  <text x="48" y="116" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5" fill="#e2e8f0">AI, Hugging Face &amp; LM Studio LLMs.</text>
+  <circle cx="32" cy="112" r="3.5" fill="#22d3ee" />
+  <text x="48" y="117" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5" fill="#e2e8f0">Based in Birjand, Iran.</text>
 
-  <circle cx="32" cy="144" r="3.5" fill="#34d399" />
-  <text x="48" y="149" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5" fill="#e2e8f0">HTML, CSS, JS, Node.js, PHP &amp; Python.</text>
+  <circle cx="32" cy="145" r="3.5" fill="#34d399" />
+  <text x="48" y="150" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5" fill="#e2e8f0">PHP, JS, Python, Bootstrap, SQL &amp; UI.</text>
 
-  <circle cx="32" cy="177" r="3.5" fill="#ec4899" />
-  <text x="48" y="182" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5" fill="#e2e8f0">Always learning &amp; building smarter.</text>
+  <circle cx="32" cy="178" r="3.5" fill="#ec4899" />
+  <text x="48" y="183" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5" fill="#e2e8f0">Passionate about AI &amp; clean software.</text>
 </svg>
