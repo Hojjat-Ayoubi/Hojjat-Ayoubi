@@ -1,11 +1,11 @@
 <div align="center">
 
-<!-- Electric Indigo / Navy Bento Hero Banner -->
-<img src="./banner.svg" width="100%" alt="Hojjat Ayoubi Dashboard" />
+<!-- Exact edge-to-edge alignment: Banner (716px) = Pair (356 + 4 + 356 = 716px). Full-width on mobile! -->
+<img src="./banner.svg" width="716" alt="Hojjat Ayoubi Dashboard" />
 
 <br />
 
-<!-- Top KPI Cards: width="356" fits 2-up on laptop (~720px) AND stacks full-width on mobile -->
+<!-- Top KPI Cards: 4-across on laptop aligned with banner, full-width stacked on mobile -->
 <img src="./kpi-left.svg" width="356" alt="Languages and Contributions" />
 <img src="./kpi-right.svg" width="356" alt="Streak and Focus" />
 
