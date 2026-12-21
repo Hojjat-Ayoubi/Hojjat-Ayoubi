@@ -35,19 +35,13 @@
     <text x="480" y="58" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="23" font-weight="800" fill="#ffffff" text-anchor="middle">Let's build something meaningful together.</text>
     <text x="480" y="88" font-family="Vazirmatn, Tahoma, Segoe UI, sans-serif" font-size="14" fill="#cbd5e1" text-anchor="middle">هر سیستم بزرگ با یک خط کد و یک گفت‌وگوی ساده شروع می‌شود</text>
 
-    <!-- Contact pill tags inside footer -->
-    <g transform="translate(216, 112)">
-      <rect x="0" y="0" width="124" height="30" rx="15" fill="#0f172a" fill-opacity="0.65" stroke="#6366f1" stroke-opacity="0.55" stroke-width="1" />
-      <text x="62" y="19.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#e0e7ff" text-anchor="middle">GitHub</text>
+    <!-- Contact pill tags inside footer (GitHub + Email only, centered) -->
+    <g transform="translate(264, 112)">
+      <rect x="0" y="0" width="176" height="32" rx="16" fill="#0f172a" fill-opacity="0.65" stroke="#6366f1" stroke-opacity="0.55" stroke-width="1" />
+      <text x="88" y="20.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#e0e7ff" text-anchor="middle">github/Hojjat-Ayoubi</text>
 
-      <rect x="134" y="0" width="124" height="30" rx="15" fill="#0f172a" fill-opacity="0.65" stroke="#22d3ee" stroke-opacity="0.55" stroke-width="1" />
-      <text x="196" y="19.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#cffafe" text-anchor="middle">Email</text>
-
-      <rect x="268" y="0" width="124" height="30" rx="15" fill="#0f172a" fill-opacity="0.65" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="1" />
-      <text x="330" y="19.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#e0f2fe" text-anchor="middle">Telegram</text>
-
-      <rect x="402" y="0" width="124" height="30" rx="15" fill="#0f172a" fill-opacity="0.65" stroke="#ec4899" stroke-opacity="0.55" stroke-width="1" />
-      <text x="464" y="19.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#fce7f3" text-anchor="middle">Instagram</text>
+      <rect x="190" y="0" width="242" height="32" rx="16" fill="#0f172a" fill-opacity="0.65" stroke="#22d3ee" stroke-opacity="0.55" stroke-width="1" />
+      <text x="311" y="20.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#cffafe" text-anchor="middle">hojatt.ayoubi@gmail.com</text>
     </g>
   </g>
 
