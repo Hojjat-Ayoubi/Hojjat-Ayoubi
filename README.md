@@ -56,13 +56,10 @@ $ cat skills.json
 
 <div align="center">
 
-<!-- Rounded Corners Matched Across All Analytics Cards -->
-<img height="175" src="https://github-readme-stats.vercel.app/api?username=Hojjat-Ayoubi&show_icons=true&theme=tokyonight&bg_color=0d1117&title_color=2dd4bf&icon_color=c69c5b&text_color=d1d5db&border_color=30363d&border_radius=14&include_all_commits=true" alt="GitHub Stats" />
-<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hojjat-Ayoubi&layout=compact&theme=tokyonight&bg_color=0d1117&title_color=2dd4bf&text_color=e5e7eb&border_color=30363d&border_radius=14" alt="Top Languages" />
-
-<br />
-
-<img src="https://streak-stats.demolab.com?user=Hojjat-Ayoubi&background=0d1117&border=30363d&border_radius=14&stroke=2dd4bf&ring=c69c5b&fire=c69c5b&currStreakNum=ffffff&sideNums=e5e7eb&dates=8b949e&sideLabels=2dd4bf&currStreakLabel=c69c5b" alt="GitHub Streak" />
+<!-- Two Live Verified Cards — Side-by-Side, Equal Height, Zero Errors -->
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hojjat-Ayoubi&layout=compact&langs_count=6&hide_border=false&bg_color=0d1117&title_color=2dd4bf&text_color=e5e7eb&border_color=30363d&border_radius=14&card_width=380" alt="Most Used Languages" />
+&nbsp;
+<img height="170" src="https://streak-stats.demolab.com?user=Hojjat-Ayoubi&background=0d1117&border=30363d&border_radius=14&stroke=2dd4bf&ring=c69c5b&fire=c69c5b&currStreakNum=ffffff&sideNums=e5e7eb&dates=8b949e&sideLabels=2dd4bf&currStreakLabel=c69c5b&card_width=440" alt="GitHub Streak" />
 
 </div>
 
