@@ -1,6 +1,6 @@
 <div align="center">
 
-<!-- Self-Hosted Custom SVG Hero Banner -->
+<!-- Custom SVG Hero Banner (Tightened 960x250 for sharp mobile & desktop display) -->
 <img src="./banner.svg" width="100%" alt="Hojjat Ayoubi" />
 
 <br />
@@ -14,8 +14,10 @@
   <img src="https://img.shields.io/badge/lang-EN%20%7C%20FA-2dd4bf?style=flat&labelColor=161b22" alt="Language" />
 </p>
 
-<!-- Rounded Bilingual About Me Bento Cards -->
-<img src="./about-card.svg" width="100%" alt="About Me" />
+<!-- Individual About Cards: Side-by-side on desktop, full-size stacked on mobile -->
+<img src="./about-en.svg" width="420" alt="About Me" />
+&nbsp;
+<img src="./about-fa.svg" width="420" alt="درباره من" />
 
 </div>
 
@@ -23,14 +25,24 @@
 
 ```bash
 $ whoami
-> Hojjat Ayoubi — Developer | AI & Local LLMs | Modern Web UI
+> Hojjat Ayoubi
+> Developer · AI & Web
 
 $ cat skills.json
-> {
->   "ai": ["Hugging Face", "LM Studio (Local LLMs)", "Prompt Engineering"],
->   "web": ["HTML5", "CSS3", "JavaScript (ES6+)", "Node.js", "PHP", "Responsive RTL UI"],
->   "tools": ["Git", "GitHub Pages", "PowerShell", "Python", "VS Code"]
-> }
+{
+  "ai": [
+    "Hugging Face",
+    "LM Studio (Local LLMs)"
+  ],
+  "web": [
+    "HTML5", "CSS3", "JS",
+    "Node.js", "PHP"
+  ],
+  "tools": [
+    "Git", "GitHub Pages",
+    "PowerShell", "Python"
+  ]
+}
 ```
 
 ---
@@ -45,8 +57,12 @@ $ cat skills.json
 
 <br /><br />
 
-<!-- Rounded 3-Column Bento Skills Cards -->
-<img src="./skills-card.svg" width="100%" alt="Skills & Tools" />
+<!-- Individual Skill Cards: 3-in-a-row on desktop, crisp & readable on mobile -->
+<img src="./skill-ai.svg" width="268" alt="AI & Models" />
+&nbsp;
+<img src="./skill-web.svg" width="268" alt="Web & UI/UX" />
+&nbsp;
+<img src="./skill-tools.svg" width="268" alt="Tools & Systems" />
 
 </div>
 
@@ -56,7 +72,6 @@ $ cat skills.json
 
 <div align="center">
 
-<!-- Two Live Verified Cards — Side-by-Side, Equal Height, Zero Errors -->
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hojjat-Ayoubi&layout=compact&langs_count=6&hide_border=false&bg_color=0d1117&title_color=2dd4bf&text_color=e5e7eb&border_color=30363d&border_radius=14&card_width=380" alt="Most Used Languages" />
 &nbsp;
 <img height="170" src="https://streak-stats.demolab.com?user=Hojjat-Ayoubi&background=0d1117&border=30363d&border_radius=14&stroke=2dd4bf&ring=c69c5b&fire=c69c5b&currStreakNum=ffffff&sideNums=e5e7eb&dates=8b949e&sideLabels=2dd4bf&currStreakLabel=c69c5b&card_width=440" alt="GitHub Streak" />
