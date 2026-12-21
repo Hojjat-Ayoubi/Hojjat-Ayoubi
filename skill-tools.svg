@@ -1,0 +1,10 @@
+<svg width="268" height="190" viewBox="0 0 268 190" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="0.75" y="0.75" width="266.5" height="188.5" rx="16" fill="#0d1117" stroke="#30363d" stroke-width="1.5" />
+  <rect x="22" y="22" width="144" height="28" rx="14" fill="#16212c" stroke="#58a6ff" stroke-opacity="0.4" stroke-width="1" />
+  <text x="94" y="40.5" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#79c0ff" text-anchor="middle">Tools &amp; Systems</text>
+
+  <text x="22" y="80" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#e5e7eb">Git &amp; GitHub Pages</text>
+  <text x="22" y="109" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#9ca3af">Browser LocalStorage</text>
+  <text x="22" y="138" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#9ca3af">PowerShell &amp; Debug</text>
+  <text x="22" y="167" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#9ca3af">VS Code &amp; Clean Code</text>
+</svg>

@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl" data-industry="beauty">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>دموی هوشمند جذب مشتری، نوبت‌گیری و اتوماسیون</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- هدر اصلی -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand-mini">
+        <div class="brand-logo" id="brandLogo">آ</div>
+        <div class="brand-text">
+          <div class="brand-title-row">
+            <span class="brand-title" id="headerBusinessName">کلینیک زیبایی آریا</span>
+            <span class="brand-badge">دموی زنده</span>
+          </div>
+          <span class="brand-handle" id="headerHandle" dir="ltr">@arya.clinic</span>
+        </div>
+      </div>
+
+      <nav class="mode-tabs" role="tablist" aria-label="بخش‌های دمو">
+        <button class="mode-tab active" data-view="patient" role="tab" aria-selected="true">
+          <span>۱. صفحه مشتری</span>
+        </button>
+        <button class="mode-tab" data-view="admin" role="tab" aria-selected="false">
+          <span>۲. پنل مدیریت</span>
+          <span class="tab-count" id="pendingBadge">2</span>
+        </button>
+        <button class="mode-tab" data-view="automation" role="tab" aria-selected="false">
+          <span>۳. اتوماسیون</span>
+        </button>
+        <button class="mode-tab" data-view="roi" role="tab" aria-selected="false">
+          <span>۴. سود و بازگشت</span>
+        </button>
+      </nav>
+
+      <button class="btn-icon" id="openSettingsBtn" title="شخصی‌سازی نام و برند برای ارائه">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="12" cy="12" r="3"></circle>
+          <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9c0 .66.39 1.26 1 1.51.23.1.48.14.73.14H21a2 2 0 1 1 0 4h-.09c-.66 0-1.26.39-1.51 1z"></path>
+        </svg>
+        <span class="hide-mobile">شخصی‌سازی</span>
+      </button>
+    </div>
+
+    <!-- نوار تغییر سریع صنف (با یک کلیک ظاهر و محتوای کل دمو عوض می‌شود) -->
+    <div class="industry-bar">
+      <div class="industry-bar-inner">
+        <span class="industry-label">تست سریع برای صنف:</span>
+        <div class="industry-pills" role="group" aria-label="انتخاب صنف">
+          <button class="industry-pill active" data-industry="beauty">✨ کلینیک زیبایی</button>
+          <button class="industry-pill" data-industry="dental">🦷 دندانپزشکی</button>
+          <button class="industry-pill" data-industry="salon">💇‍♀️ سالن زیبایی زنانه</button>
+          <button class="industry-pill" data-industry="barber">💈 آرایشگاه مردانه</button>
+        </div>
+        <button class="copy-link-btn" id="copyBioLinkBtn">کپی لینک بیو</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- ==================== تب ۱: صفحه مشتری (لینک بیو اینستاگرام) ==================== -->
+    <section id="view-patient" class="view active">
+      <div class="patient-layout">
+        <!-- ستون معرفی و اعتمادسازی -->
+        <aside class="hero-panel">
+          <div class="hero-pill">
+            <span class="pulse-dot"></span>
+            <span id="heroBadgeText">رزرو آنلاین در ۱۵ ثانیه · بدون معطلی پشت تلفن</span>
+          </div>
+
+          <h1 id="heroBusinessName">کلینیک زیبایی آریا</h1>
+          <p class="hero-subtitle" id="heroSubtitle"></p>
+
+          <div class="trust-row">
+            <div class="trust-item">
+              <strong id="statClients">+۲,۴۰۰</strong>
+              <span id="statClientsLabel">مراجعه‌کننده راضی</span>
+            </div>
+            <div class="trust-item">
+              <strong id="statRating">۴.۹ / ۵</strong>
+              <span>امتیاز مشتریان</span>
+            </div>
+            <div class="trust-item">
+              <strong id="statCity">تهران · سعادت‌آباد</strong>
+              <span>شعبه مرکزی</span>
+            </div>
+          </div>
+
+          <div class="highlights-card">
+            <div class="highlights-head">
+              <h3>مزایای رزرو آنلاین از این صفحه</h3>
+              <span class="verified-chip">تضمین وقت دقیق</span>
+            </div>
+            <ul class="check-list" id="heroFeaturesList"></ul>
+          </div>
+
+          <div class="quick-pitch-box">
+            <strong>💡 نکته برای ارائه به مشتری:</strong>
+            از نوار بالای صفحه می‌توانید همین دمو را با یک کلیک برای <b>دندانپزشک</b>، <b>کلینیک زیبایی</b>، <b>سالن زنانه</b> یا <b>آرایشگاه مردانه</b> تغییر دهید و با دکمه «شخصی‌سازی» اسم واقعی خودشان را بگذارید.
+          </div>
+        </aside>
+
+        <!-- ستون فرم رزرو ۴ مرحله‌ای -->
+        <div class="booking-card">
+          <div class="booking-card-header">
+            <div>
+              <h2 id="bookingCardTitle">رزرو نوبت آنلاین</h2>
+              <p id="bookingCardSub">زمان دلخواه خود را انتخاب کنید تا تأییدیه فوری ارسال شود.</p>
+            </div>
+            <span class="step-indicator" id="stepIndicator">گام ۱ از ۴</span>
+          </div>
+
+          <div class="progress-bar">
+            <div class="progress-fill" id="progressFill" style="width: 25%"></div>
+          </div>
+
+          <form id="bookingForm" novalidate>
+            <!-- گام ۱: انتخاب خدمت -->
+            <div class="form-step active" data-step="1">
+              <label class="field-label" id="serviceFieldLabel">خدمت مورد نظرتان را انتخاب کنید:</label>
+              <div class="service-grid" id="serviceGrid"></div>
+              <div class="step-actions">
+                <button type="button" class="btn-primary full" id="toStep2Btn">
+                  ادامه و انتخاب متخصص ←
+                </button>
+              </div>
+            </div>
+
+            <!-- گام ۲: انتخاب پزشک / متخصص / آرایشگر -->
+            <div class="form-step" data-step="2">
+              <label class="field-label" id="staffFieldLabel">ترجیح می‌دهید با چه کسی وقت بگیرید؟</label>
+              <div class="staff-grid" id="staffGrid"></div>
+              <div class="step-actions split">
+                <button type="button" class="btn-secondary" data-back="1">→ برگشت</button>
+                <button type="button" class="btn-primary" id="toStep3Btn">ادامه و انتخاب زمان ←</button>
+              </div>
+            </div>
+
+            <!-- گام ۳: انتخاب روز و ساعت -->
+            <div class="form-step" data-step="3">
+              <label class="field-label">روز پیشنهادی شما</label>
+              <div class="pill-grid" id="dayGrid"></div>
+
+              <label class="field-label mt-18">ساعت خالی</label>
+              <div class="pill-grid cols-2" id="timeGrid"></div>
+              <p class="slot-hint">ساعت‌های خاکستری قبلاً رزرو شده‌اند و سیستم به‌صورت خودکار قفلشان می‌کند.</p>
+
+              <div class="step-actions split">
+                <button type="button" class="btn-secondary" data-back="2">→ برگشت</button>
+                <button type="button" class="btn-primary" id="toStep4Btn">ادامه و ثبت نهایی ←</button>
+              </div>
+            </div>
+
+            <!-- گام ۴: اطلاعات تماس -->
+            <div class="form-step" data-step="4">
+              <div class="summary-chip" id="selectionSummary"></div>
+
+              <div class="input-group">
+                <label class="field-label" for="patientName">نام و نام خانوادگی</label>
+                <input type="text" id="patientName" placeholder="مثلاً: سارا محمدی" required />
+              </div>
+
+              <div class="input-group">
+                <label class="field-label" for="patientPhone">شماره تماس (واتساپ / پیامک)</label>
+                <input type="tel" id="patientPhone" dir="ltr" placeholder="0912 345 6789" required />
+              </div>
+
+              <div class="input-group">
+                <label class="field-label" for="patientNote">توضیح کوتاه (اختیاری)</label>
+                <textarea id="patientNote" rows="2" placeholder="مثلاً: اولین بار است مراجعه می‌کنم / لطفاً قبلش تماس بگیرید"></textarea>
+              </div>
+
+              <div class="step-actions split">
+                <button type="button" class="btn-secondary" data-back="3">→ برگشت</button>
+                <button type="submit" class="btn-primary">تأیید و ثبت نوبت نهایی ✓</button>
+              </div>
+            </div>
+          </form>
+
+          <!-- کارت موفقیت نهایی -->
+          <div class="success-state" id="bookingSuccess" hidden>
+            <div class="success-icon">✓</div>
+            <h3>نوبت شما با موفقیت ثبت شد!</h3>
+            <p id="successDetail"></p>
+
+            <div class="ticket-card" id="ticketCard"></div>
+
+            <div class="mock-chat-preview">
+              <div class="mock-chat-label">پیامی که سیستم در کمتر از ۲ ثانیه برای مشتری می‌فرستد:</div>
+              <div class="chat-bubble outgoing" id="instantClientMsg"></div>
+            </div>
+
+            <div class="step-actions split">
+              <button type="button" class="btn-secondary" id="newBookingBtn">ثبت نوبت جدید</button>
+              <button type="button" class="btn-primary" id="goToAdminBtn">مشاهده در پنل مدیریت ←</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== تب ۲: پنل مدیریت و نوبت‌ها ==================== -->
+    <section id="view-admin" class="view">
+      <div class="section-header">
+        <div>
+          <h2 id="adminTitle">پنل مدیریت نوبت‌ها و مشتریان</h2>
+          <p>تمام رزروهای لینک بیو اینستاگرام و تبلیغات، یک‌جا و بدون گم‌شدن حتی یک دایرکت.</p>
+        </div>
+        <div class="header-actions">
+          <button class="btn-secondary" id="quickAddDemoLead">+ ثبت مشتری تستی</button>
+          <button class="btn-primary" id="exportCsvBtn">خروجی اکسل (CSV)</button>
+        </div>
+      </div>
+
+      <div class="kpi-grid">
+        <div class="kpi-card">
+          <span class="kpi-label">کل نوبت‌های ثبت‌شده</span>
+          <strong class="kpi-value" id="kpiTotal">0</strong>
+          <span class="kpi-trend positive">بدون پیام گمشده</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-label">در انتظار تأیید پذیرش</span>
+          <strong class="kpi-value" id="kpiPending">0</strong>
+          <span class="kpi-trend warn">ارسال آنی به تلگرام/واتساپ</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-label">تأییدشده و یادآوری‌شده</span>
+          <strong class="kpi-value" id="kpiConfirmed">0</strong>
+          <span class="kpi-trend positive">ضد کنسلی فعال</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-label">ارزش تقریبی نوبت‌ها</span>
+          <strong class="kpi-value" id="kpiRevenue">0</strong>
+          <span class="kpi-trend muted">محاسبه خودکار</span>
+        </div>
+      </div>
+
+      <!-- نمودار ساده و تمیز شلوغی روزهای هفته -->
+      <div class="panel-card chart-card">
+        <div class="chart-head">
+          <div>
+            <h3>پیک شلوغی نوبت‌ها در هفته</h3>
+            <p>بر اساس رزروهای واقعی و نمونه تا زمان‌بندی پرسنل دقیق‌تر شود.</p>
+          </div>
+          <span class="kpi-trend positive">کاهش ۴۲٪ نوبت سوخته</span>
+        </div>
+        <div class="week-bars" id="weekBars"></div>
+      </div>
+
+      <div class="panel-card mt-20">
+        <div class="panel-toolbar">
+          <div class="filter-pills" id="statusFilters">
+            <button class="filter-pill active" data-filter="all">همه</button>
+            <button class="filter-pill" data-filter="pending">در انتظار تأیید</button>
+            <button class="filter-pill" data-filter="confirmed">تأییدشده</button>
+            <button class="filter-pill" data-filter="reminded">یادآوری‌شده</button>
+            <button class="filter-pill" data-filter="done">انجام‌شده</button>
+          </div>
+          <div class="search-wrap">
+            <input type="text" id="searchLeads" placeholder="جستجوی نام، شماره، خدمت یا متخصص..." />
+          </div>
+        </div>
+
+        <div class="table-wrap">
+          <table class="leads-table">
+            <thead>
+              <tr>
+                <th>مشتری</th>
+                <th>خدمت</th>
+                <th>متخصص / پرسنل</th>
+                <th>زمان</th>
+                <th>ارزش تقریبی</th>
+                <th>وضعیت</th>
+                <th>اقدام سریع</th>
+              </tr>
+            </thead>
+            <tbody id="leadsTableBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== تب ۳: موتور اتوماسیون و بازگشت مشتری ==================== -->
+    <section id="view-automation" class="view">
+      <div class="section-header">
+        <div>
+          <h2>موتور اتوماسیون، ضد کنسلی و بازگشت مشتری</h2>
+          <p>کارهایی که منشی معمولاً فراموش می‌کند یا وقتش را ندارد، اینجا خودکار انجام می‌شود.</p>
+        </div>
+      </div>
+
+      <div class="auto-grid cols-3">
+        <!-- کارت ۱: اعلان فوری -->
+        <article class="auto-card">
+          <div class="auto-card-top">
+            <span class="auto-tag">۱. شکار آنی مشتری</span>
+            <label class="switch">
+              <input type="checkbox" checked id="toggleInstantLead" />
+              <span class="slider"></span>
+            </label>
+          </div>
+          <h3>اعلان فوری به تلگرام / واتساپ</h3>
+          <p>مشخصات کامل مشتری در کمتر از ۲ ثانیه با نام متخصص و خدمت انتخابی ارسال می‌شود.</p>
+          <div class="phone-preview">
+            <div class="phone-top">🤖 ربات پذیرش</div>
+            <div class="chat-bubble incoming" id="simTelegramMsg"></div>
+          </div>
+          <button class="btn-secondary full" id="simulateLeadAlertBtn">شبیه‌سازی ارسال فوری</button>
+        </article>
+
+        <!-- کارت ۲: یادآوری ضد کنسلی -->
+        <article class="auto-card">
+          <div class="auto-card-top">
+            <span class="auto-tag gold">۲. ضد کنسلی (No-Show)</span>
+            <label class="switch">
+              <input type="checkbox" checked id="toggleNoShow" />
+              <span class="slider"></span>
+            </label>
+          </div>
+          <h3>یادآوری خودکار با دکمه تأیید</h3>
+          <p>۲۴ ساعت و ۲ ساعت قبل از نوبت، مشتری با یک کلیک حضورش را قطعی یا جابه‌جا می‌کند.</p>
+          <div class="phone-preview">
+            <div class="phone-top">💬 پیامک / واتساپ</div>
+            <div class="chat-bubble incoming" id="simReminderMsg"></div>
+            <div class="sim-inline-actions">
+              <button type="button" class="inline-chip ok" id="simConfirmReplyBtn">✓ قطعی می‌آیم</button>
+              <button type="button" class="inline-chip alt" id="simRescheduleReplyBtn">↻ تغییر ساعت</button>
+            </div>
+          </div>
+          <button class="btn-secondary full" id="simulateReminderBtn">ارسال به همه تأییدشده‌ها</button>
+        </article>
+
+        <!-- کارت ۳: دریافت نظر ۵ ستاره -->
+        <article class="auto-card">
+          <div class="auto-card-top">
+            <span class="auto-tag success">۳. رشد اعتبار و اکسپلور</span>
+            <label class="switch">
+              <input type="checkbox" checked id="toggleReview" />
+              <span class="slider"></span>
+            </label>
+          </div>
+          <h3>دریافت خودکار نظر ۵ ستاره</h3>
+          <p>۳ ساعت بعد از اتمام کار، لینک ثبت نظر در گوگل‌مپ / نشان / استوری برای مشتری راضی فرستاده می‌شود.</p>
+          <div class="phone-preview">
+            <div class="phone-top">⭐ نظرسنجی پس از مراجعه</div>
+            <div class="chat-bubble incoming" id="simReviewMsg"></div>
+          </div>
+          <button class="btn-secondary full" id="simulateReviewBtn">شبیه‌سازی ارسال نظرسنجی</button>
+        </article>
+      </div>
+
+      <!-- کمپین بازگشت مشتریان قدیمی -->
+      <div class="panel-card recall-card mt-20">
+        <div class="recall-header">
+          <div>
+            <span class="auto-tag success">۴. سود خالص بدون هزینه تبلیغات جدید</span>
+            <h3 id="recallHeading">کمپین هوشمند بازگشت مشتریان قدیمی</h3>
+            <p id="recallDesc">سیستم مشتریانی که موعد ترمیم یا مراجعه دوره‌ای‌شان رسیده را لیست می‌کند و با یک کلیک پیام شخصی‌سازی‌شده می‌فرستد.</p>
+          </div>
+          <div class="recall-roi">
+            <span>درآمد بالقوه قابل بازگشت:</span>
+            <strong id="recallPotential">0</strong>
+          </div>
+        </div>
+
+        <div class="recall-list" id="recallList"></div>
+
+        <div class="recall-footer">
+          <span id="recallStatusText">آماده ارسال پیام یادآوری به مشتریان در نوبت بازگشت</span>
+          <div class="footer-btns">
+            <button class="btn-secondary" id="resetRecallBtn">ریست وضعیت</button>
+            <button class="btn-primary" id="runRecallCampaignBtn">اجرای کمپین بازگشت ✨</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== تب ۴: ماشین‌حساب سود و بازگشت سرمایه ==================== -->
+    <section id="view-roi" class="view">
+      <div class="section-header">
+        <div>
+          <h2>چقدر سود اضافه وارد کسب‌وکارتان می‌شود؟</h2>
+          <p>این ۳ عدد را بر اساس وضعیت واقعی همین کسب‌وکار جابه‌جا کنید تا بازگشت سرمایه سیستم را لحظه‌ای ببینید.</p>
+        </div>
+      </div>
+
+      <div class="roi-layout">
+        <div class="panel-card roi-controls">
+          <div class="slider-group">
+            <div class="slider-head">
+              <label for="roiTicket">میانگین ارزش هر مشتری / پرونده</label>
+              <strong id="roiTicketVal"></strong>
+            </div>
+            <input type="range" id="roiTicket" min="1" max="50" value="10" />
+          </div>
+
+          <div class="slider-group">
+            <div class="slider-head">
+              <label for="roiLostWeek">مشتری ازدست‌رفته در هفته (دایرکت گمشده + کنسلی)</label>
+              <strong id="roiLostWeekVal"></strong>
+            </div>
+            <input type="range" id="roiLostWeek" min="1" max="25" value="4" />
+          </div>
+
+          <div class="slider-group">
+            <div class="slider-head">
+              <label for="roiRecallMonth">مشتری قدیمی که ماهانه با یادآور برمی‌گردد</label>
+              <strong id="roiRecallMonthVal"></strong>
+            </div>
+            <input type="range" id="roiRecallMonth" min="0" max="40" value="6" />
+          </div>
+
+          <p class="roi-footnote">
+            محاسبه محافظه‌کارانه: فرض می‌کنیم این سیستم فقط <b>۵۰٪</b> از نوبت‌های ازدست‌رفته و دایرکت‌های پاسخ‌داده‌نشده را نجات می‌دهد.
+          </p>
+        </div>
+
+        <div class="roi-result-card">
+          <span class="roi-tag">درآمد ماهانه اضافی (تخمینی)</span>
+          <strong class="roi-big-number" id="roiMonthlyGain">0</strong>
+          <div class="roi-breakdown">
+            <div>
+              <span>از نجات نوبت‌ها و دایرکت‌ها</span>
+              <b id="roiSavedPart">0</b>
+            </div>
+            <div>
+              <span>از بازگشت مشتریان قدیمی</span>
+              <b id="roiRecallPart">0</b>
+            </div>
+            <div class="roi-year">
+              <span>تخمین اثر سالانه</span>
+              <b id="roiYearlyGain">0</b>
+            </div>
+          </div>
+          <button class="btn-gold full" id="copyRoiPitchBtn">کپی متن خلاصه برای ارسال به مشتری</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- مودال شخصی‌سازی برند -->
+  <div class="modal-backdrop" id="settingsModal" hidden>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="settingsTitle">
+      <div class="modal-header">
+        <h3 id="settingsTitle">شخصی‌سازی سریع دمو برای مشتری هدف</h3>
+        <button class="btn-close" id="closeSettingsBtn" aria-label="بستن">×</button>
+      </div>
+      <div class="modal-body">
+        <p class="modal-desc">قبل از ارسال لینک یا ارائه، نام، پیج، نوع صنف و واحد پول را در چند ثانیه تغییر دهید.</p>
+
+        <div class="input-group">
+          <label class="field-label" for="cfgIndustry">نوع کسب‌وکار</label>
+          <select id="cfgIndustry">
+            <option value="beauty">کلینیک زیبایی، پوست و مو</option>
+            <option value="dental">کلینیک دندانپزشکی</option>
+            <option value="salon">سالن زیبایی زنانه</option>
+            <option value="barber">آرایشگاه مردانه / باربرشاپ</option>
+          </select>
+        </div>
+
+        <div class="input-group">
+          <label class="field-label" for="cfgBusinessName">نام برند / کلینیک / سالن</label>
+          <input type="text" id="cfgBusinessName" />
+        </div>
+
+        <div class="two-col">
+          <div class="input-group">
+            <label class="field-label" for="cfgCity">شهر / محله</label>
+            <input type="text" id="cfgCity" />
+          </div>
+          <div class="input-group">
+            <label class="field-label" for="cfgHandle">آیدی اینستاگرام</label>
+            <input type="text" id="cfgHandle" dir="ltr" placeholder="@my.clinic" />
+          </div>
+        </div>
+
+        <div class="input-group">
+          <label class="field-label" for="cfgCurrency">واحد پول (ایران / دبی / اروپا)</label>
+          <select id="cfgCurrency">
+            <option value="toman">تومان (بازار ایران)</option>
+            <option value="aed">درهم (کسب‌وکارهای فارسی‌زبان دبی)</option>
+            <option value="usd">دلار (اروپا / کانادا / ترکیه)</option>
+          </select>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button class="btn-secondary" id="resetDemoBtn">بازنشانی</button>
+        <div class="footer-btns">
+          <button class="btn-secondary" id="copyCustomLinkBtn">کپی لینک اختصاصی</button>
+          <button class="btn-primary" id="saveSettingsBtn">اعمال تغییرات</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- نوتیفیکیشن توست -->
+  <div class="toast-container" id="toastContainer" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>

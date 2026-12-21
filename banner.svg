@@ -1,100 +1,100 @@
-<svg width="1200" height="280" viewBox="0 0 1200 280" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="960" height="250" viewBox="0 0 960 250" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="280" gradientUnits="userSpaceOnUse">
+    <linearGradient id="bg" x1="0" y1="0" x2="960" y2="250" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#0b1117" />
       <stop offset="52%" stop-color="#0e1b1f" />
       <stop offset="100%" stop-color="#14161a" />
     </linearGradient>
 
-    <radialGradient id="glowTeal" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(220 60) rotate(25) scale(420 220)">
-      <stop offset="0%" stop-color="#2dd4bf" stop-opacity="0.22" />
+    <radialGradient id="glowTeal" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(180 50) rotate(24) scale(360 200)">
+      <stop offset="0%" stop-color="#2dd4bf" stop-opacity="0.24" />
       <stop offset="100%" stop-color="#2dd4bf" stop-opacity="0" />
     </radialGradient>
 
-    <radialGradient id="glowGold" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1010 220) rotate(-18) scale(380 210)">
-      <stop offset="0%" stop-color="#c69c5b" stop-opacity="0.22" />
+    <radialGradient id="glowGold" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(800 200) rotate(-18) scale(340 190)">
+      <stop offset="0%" stop-color="#c69c5b" stop-opacity="0.24" />
       <stop offset="100%" stop-color="#c69c5b" stop-opacity="0" />
     </radialGradient>
 
-    <linearGradient id="accentLine" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+    <linearGradient id="accentLine" x1="0" y1="0" x2="960" y2="0" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#2dd4bf" stop-opacity="0" />
-      <stop offset="35%" stop-color="#2dd4bf" stop-opacity="0.9" />
-      <stop offset="68%" stop-color="#c69c5b" stop-opacity="0.9" />
+      <stop offset="32%" stop-color="#2dd4bf" stop-opacity="0.95" />
+      <stop offset="68%" stop-color="#c69c5b" stop-opacity="0.95" />
       <stop offset="100%" stop-color="#c69c5b" stop-opacity="0" />
     </linearGradient>
 
-    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#2dd4bf" stroke-opacity="0.055" stroke-width="1" />
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#2dd4bf" stroke-opacity="0.06" stroke-width="1" />
     </pattern>
 
-    <linearGradient id="titleGrad" x1="0" y1="0" x2="480" y2="0" gradientUnits="userSpaceOnUse">
+    <linearGradient id="titleGrad" x1="0" y1="0" x2="430" y2="0" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#ffffff" />
-      <stop offset="65%" stop-color="#d7f3ef" />
+      <stop offset="62%" stop-color="#d7f3ef" />
       <stop offset="100%" stop-color="#e7cfa6" />
     </linearGradient>
 
     <clipPath id="rounded">
-      <rect width="1200" height="280" rx="20" />
+      <rect width="960" height="250" rx="20" />
     </clipPath>
   </defs>
 
   <g clip-path="url(#rounded)">
-    <rect width="1200" height="280" fill="url(#bg)" />
-    <rect width="1200" height="280" fill="url(#grid)" />
-    <rect width="1200" height="280" fill="url(#glowTeal)" />
-    <rect width="1200" height="280" fill="url(#glowGold)" />
-    <rect x="0" y="0" width="1200" height="3" fill="url(#accentLine)" />
+    <rect width="960" height="250" fill="url(#bg)" />
+    <rect width="960" height="250" fill="url(#grid)" />
+    <rect width="960" height="250" fill="url(#glowTeal)" />
+    <rect width="960" height="250" fill="url(#glowGold)" />
+    <rect x="0" y="0" width="960" height="3" fill="url(#accentLine)" />
 
-    <!-- Right-side decorative code card -->
-    <g transform="translate(808, 44)">
-      <rect width="332" height="192" rx="16" fill="#0d1117" fill-opacity="0.9" stroke="#30363d" stroke-width="1.2" />
+    <!-- Right-side compact code card -->
+    <g transform="translate(604, 34)">
+      <rect width="316" height="182" rx="16" fill="#0d1117" fill-opacity="0.92" stroke="#30363d" stroke-width="1.3" />
       <circle cx="24" cy="22" r="5" fill="#ff5f56" />
       <circle cx="42" cy="22" r="5" fill="#ffbd2e" />
       <circle cx="60" cy="22" r="5" fill="#27c93f" />
-      <text x="308" y="26" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#6e7681" text-anchor="end">profile.ts</text>
-      <line x1="0" y1="40" x2="332" y2="40" stroke="#21262d" stroke-width="1" />
+      <text x="292" y="26" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#6e7681" text-anchor="end">profile.ts</text>
+      <line x1="0" y1="39" x2="316" y2="39" stroke="#21262d" stroke-width="1" />
 
-      <text x="24" y="70" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" fill="#2dd4bf">const</text>
-      <text x="72" y="70" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" fill="#e6edf3">dev = {</text>
+      <text x="22" y="68" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#2dd4bf">const</text>
+      <text x="72" y="68" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#e6edf3">dev = {</text>
 
-      <text x="42" y="98" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#8b949e">focus:</text>
-      <text x="99" y="98" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#e7cfa6">"AI &amp; Web Dev",</text>
+      <text x="38" y="95" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" fill="#8b949e">focus:</text>
+      <text x="95" y="95" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" fill="#e7cfa6">"AI &amp; Web",</text>
 
-      <text x="42" y="124" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#8b949e">llms:</text>
-      <text x="99" y="124" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#7ee787">["HF", "LM Studio"],</text>
+      <text x="38" y="121" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" fill="#8b949e">llms:</text>
+      <text x="95" y="121" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" fill="#7ee787">["HF", "LMS"],</text>
 
-      <text x="42" y="150" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#8b949e">stack:</text>
-      <text x="99" y="150" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#79c0ff">["JS", "PHP", "CSS"]</text>
+      <text x="38" y="147" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" fill="#8b949e">stack:</text>
+      <text x="95" y="147" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" fill="#79c0ff">["JS", "PHP"]</text>
 
-      <text x="24" y="174" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" fill="#e6edf3">};</text>
+      <text x="22" y="169" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#e6edf3">};</text>
     </g>
 
-    <!-- Status Pill (Balanced padding: 20px left/right) -->
-    <g transform="translate(64, 52)">
-      <rect width="222" height="34" rx="17" fill="#0f2f2e" fill-opacity="0.8" stroke="#2dd4bf" stroke-opacity="0.4" stroke-width="1" />
+    <!-- Status Pill -->
+    <g transform="translate(46, 38)">
+      <rect width="234" height="34" rx="17" fill="#0f2f2e" fill-opacity="0.82" stroke="#2dd4bf" stroke-opacity="0.45" stroke-width="1" />
       <circle cx="22" cy="17" r="4.5" fill="#2dd4bf">
         <animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite" />
       </circle>
-      <text x="119" y="21.5" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#a7f3d0" text-anchor="middle">Open to Learn &amp; Collaborate</text>
+      <text x="125" y="21.5" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#a7f3d0" text-anchor="middle">Open to Learn &amp; Collaborate</text>
     </g>
 
     <!-- Main Name -->
-    <text x="64" y="148" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="58" font-weight="800" fill="url(#titleGrad)" letter-spacing="-1">Hojjat Ayoubi</text>
+    <text x="46" y="128" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="56" font-weight="800" fill="url(#titleGrad)" letter-spacing="-1">Hojjat Ayoubi</text>
 
-    <!-- Subtitle EN -->
-    <text x="64" y="186" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="19" font-weight="500" fill="#9fb3b8">
-      Software Developer  ·  AI &amp; Local LLMs  ·  Modern Web UI
+    <!-- Subtitle -->
+    <text x="46" y="164" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="19" font-weight="500" fill="#a5b8bd">
+      Developer  ·  AI &amp; Local LLMs  ·  Web UI
     </text>
 
-    <!-- Bottom Pills (Centered text with balanced padding) -->
-    <g transform="translate(64, 212)">
-      <rect width="142" height="30" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1" />
-      <text x="71" y="19.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" fill="#c69c5b" text-anchor="middle">@Hojjat-Ayoubi</text>
+    <!-- Bottom Pills -->
+    <g transform="translate(46, 188)">
+      <rect width="146" height="32" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1" />
+      <text x="73" y="21" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#c69c5b" text-anchor="middle">@Hojjat-Ayoubi</text>
 
-      <rect x="154" y="0" width="166" height="30" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1" />
-      <text x="237" y="19.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" fill="#9fb3b8" text-anchor="middle">Bilingual · EN/FA</text>
+      <rect x="158" y="0" width="166" height="32" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1" />
+      <text x="241" y="21" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#9fb3b8" text-anchor="middle">Bilingual · EN/FA</text>
     </g>
   </g>
 
-  <rect x="0.75" y="0.75" width="1198.5" height="278.5" rx="19.5" stroke="#30363d" stroke-opacity="0.85" stroke-width="1.5" />
+  <rect x="0.75" y="0.75" width="958.5" height="248.5" rx="19.5" stroke="#30363d" stroke-opacity="0.85" stroke-width="1.5" />
 </svg>
