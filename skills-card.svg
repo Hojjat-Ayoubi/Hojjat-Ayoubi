@@ -1,0 +1,37 @@
+<svg width="1200" height="206" viewBox="0 0 1200 206" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Card 1: AI & Models -->
+  <g transform="translate(0, 0)">
+    <rect x="0.75" y="0.75" width="382.5" height="204.5" rx="18" fill="#0d1117" stroke="#30363d" stroke-width="1.5" />
+    <rect x="28" y="26" width="136" height="28" rx="14" fill="#0f2f2e" stroke="#2dd4bf" stroke-opacity="0.35" stroke-width="1" />
+    <text x="96" y="44.5" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#2dd4bf" text-anchor="middle">AI &amp; Models</text>
+
+    <text x="28" y="88" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="14.5" fill="#e5e7eb">Artificial Intelligence</text>
+    <text x="28" y="118" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="14.5" fill="#9ca3af">Hugging Face Ecosystem</text>
+    <text x="28" y="148" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="14.5" fill="#9ca3af">LM Studio (Local LLMs)</text>
+    <text x="28" y="178" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="14.5" fill="#9ca3af">Prompt Engineering</text>
+  </g>
+
+  <!-- Card 2: Web & UI/UX -->
+  <g transform="translate(408, 0)">
+    <rect x="0.75" y="0.75" width="382.5" height="204.5" rx="18" fill="#0d1117" stroke="#30363d" stroke-width="1.5" />
+    <rect x="28" y="26" width="136" height="28" rx="14" fill="#2a2113" stroke="#c69c5b" stroke-opacity="0.4" stroke-width="1" />
+    <text x="96" y="44.5" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#e7cfa6" text-anchor="middle">Web &amp; UI/UX</text>
+
+    <text x="28" y="88" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="14.5" fill="#e5e7eb">HTML5 &amp; Modern CSS3</text>
+    <text x="28" y="118" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="14.5" fill="#9ca3af">JavaScript (ES6+) &amp; Node.js</text>
+    <text x="28" y="148" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="14.5" fill="#9ca3af">PHP Fundamentals</text>
+    <text x="28" y="178" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="14.5" fill="#9ca3af">Responsive &amp; RTL Interfaces</text>
+  </g>
+
+  <!-- Card 3: Tools & Systems -->
+  <g transform="translate(816, 0)">
+    <rect x="0.75" y="0.75" width="382.5" height="204.5" rx="18" fill="#0d1117" stroke="#30363d" stroke-width="1.5" />
+    <rect x="28" y="26" width="152" height="28" rx="14" fill="#16212c" stroke="#58a6ff" stroke-opacity="0.35" stroke-width="1" />
+    <text x="104" y="44.5" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#79c0ff" text-anchor="middle">Tools &amp; Systems</text>
+
+    <text x="28" y="88" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="14.5" fill="#e5e7eb">Git &amp; GitHub Pages</text>
+    <text x="28" y="118" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="14.5" fill="#9ca3af">Browser State (LocalStorage)</text>
+    <text x="28" y="148" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="14.5" fill="#9ca3af">PowerShell &amp; Diagnostics</text>
+    <text x="28" y="178" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="14.5" fill="#9ca3af">VS Code &amp; Clean Structure</text>
+  </g>
+</svg>
