@@ -40,15 +40,11 @@
 
 <br />
 
-<!-- Clickable Contact Links (جای ایمیل، تلگرام و اینستاگرام را با آیدی خودت جایگزین کن) -->
+<!-- Clickable Contact Links -->
 <p>
   <a href="https://github.com/Hojjat-Ayoubi"><img src="https://img.shields.io/badge/GitHub-Hojjat--Ayoubi-6366f1?style=flat&labelColor=0d1322&logo=github&logoColor=white" alt="GitHub" /></a>
   &nbsp;
-  <a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-Contact%20Me-22d3ee?style=flat&labelColor=0d1322&logo=gmail&logoColor=white" alt="Email" /></a>
-  &nbsp;
-  <a href="https://t.me/YOUR_USERNAME"><img src="https://img.shields.io/badge/Telegram-Message-38bdf8?style=flat&labelColor=0d1322&logo=telegram&logoColor=white" alt="Telegram" /></a>
-  &nbsp;
-  <a href="https://instagram.com/YOUR_HANDLE"><img src="https://img.shields.io/badge/Instagram-Follow-ec4899?style=flat&labelColor=0d1322&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="mailto:hojatt.ayoubi@gmail.com"><img src="https://img.shields.io/badge/Email-hojatt.ayoubi%40gmail.com-22d3ee?style=flat&labelColor=0d1322&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 </div>
