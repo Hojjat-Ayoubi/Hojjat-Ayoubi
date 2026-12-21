@@ -5,24 +5,21 @@
 
 <br />
 
-<!-- Top KPI Cards: 4-across on desktop, crisp 2x2 grid on mobile -->
-<img src="./kpi-left.svg" width="420" alt="Languages and Contributions" />
-&nbsp;
-<img src="./kpi-right.svg" width="420" alt="Streak and Focus" />
+<!-- Top KPI Cards: width="356" fits 2-up on laptop (~720px) AND stacks full-width on mobile -->
+<img src="./kpi-left.svg" width="356" alt="Languages and Contributions" />
+<img src="./kpi-right.svg" width="356" alt="Streak and Focus" />
 
-<br /><br />
+<br />
 
 <!-- Middle Charts Row: Donut Chart + Gradient Skill Progress Bars -->
-<img src="./skills-donut.svg" width="420" alt="Language Distribution" />
-&nbsp;
-<img src="./skills-bars.svg" width="420" alt="Skill Focus Areas" />
+<img src="./skills-donut.svg" width="356" alt="Language Distribution" />
+<img src="./skills-bars.svg" width="356" alt="Skill Focus Areas" />
 
-<br /><br />
+<br />
 
 <!-- Bilingual About Cards -->
-<img src="./about-en.svg" width="420" alt="About Me" />
-&nbsp;
-<img src="./about-fa.svg" width="420" alt="درباره من" />
+<img src="./about-en.svg" width="356" alt="About Me" />
+<img src="./about-fa.svg" width="356" alt="درباره من" />
 
 <br /><br />
 
@@ -34,7 +31,7 @@
 <br /><br />
 
 <!-- Live GitHub Streak Card (Matched Electric Navy/Indigo Theme) -->
-<img height="170" src="https://streak-stats.demolab.com?user=Hojjat-Ayoubi&background=0d1322&border=1f2a44&border_radius=16&stroke=6366f1&ring=22d3ee&fire=a855f7&currStreakNum=ffffff&sideNums=e2e8f0&dates=94a3b8&sideLabels=818cf8&currStreakLabel=22d3ee&card_width=420" alt="GitHub Streak" />
+<img src="https://streak-stats.demolab.com?user=Hojjat-Ayoubi&background=0d1322&border=1f2a44&border_radius=16&stroke=6366f1&ring=22d3ee&fire=a855f7&currStreakNum=ffffff&sideNums=e2e8f0&dates=94a3b8&sideLabels=818cf8&currStreakLabel=22d3ee&card_width=440" width="440" alt="GitHub Streak" />
 
 <br /><br />
 
