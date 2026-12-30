@@ -3,8 +3,8 @@
 <!-- Adaptive Hero Banner: Automatically switches between Dark & Light GitHub theme -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./banner.svg?v=3" />
-  <source media="(prefers-color-scheme: light)" srcset="./banner-light.svg?v=3" />
-  <img src="./banner-light.svg?v=3" width="800" alt="Hojjat Ayoubi Dashboard" />
+  <source media="(prefers-color-scheme: light)" srcset="./banner-light.svg?v=5" />
+  <img src="./banner-light.svg?v=5" width="800" alt="Hojjat Ayoubi Dashboard" />
 </picture>
 
 <br />
@@ -74,8 +74,8 @@
 <!-- Adaptive Footer Banner -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./footer.svg?v=3" />
-  <source media="(prefers-color-scheme: light)" srcset="./footer-light.svg?v=3" />
-  <img src="./footer-light.svg?v=3" width="800" alt="Connect with Hojjat Ayoubi" />
+  <source media="(prefers-color-scheme: light)" srcset="./footer-light.svg?v=5" />
+  <img src="./footer-light.svg?v=5" width="800" alt="Connect with Hojjat Ayoubi" />
 </picture>
 
 <br />
