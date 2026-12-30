@@ -1,0 +1,58 @@
+<svg width="420" height="300" viewBox="0 0 420 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="0.75" y="0.75" width="418.5" height="298.5" rx="18" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5" />
+  <text x="26" y="38" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#0f172a">Stack Distribution</text>
+  <text x="394" y="38" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#64748b" text-anchor="end">7 Skills</text>
+
+  <!-- Donut Chart (r=60, circumference=376.99) -->
+  <g transform="translate(114, 170) rotate(-90)">
+    <circle cx="0" cy="0" r="60" fill="none" stroke="#f1f5f9" stroke-width="16" />
+    <!-- HTML 20% = 75.40 -->
+    <circle cx="0" cy="0" r="60" fill="none" stroke="#10b981" stroke-width="16" stroke-dasharray="75.40 376.99" stroke-dashoffset="0" />
+    <!-- CSS 18% = 67.86 -->
+    <circle cx="0" cy="0" r="60" fill="none" stroke="#06b6d4" stroke-width="16" stroke-dasharray="67.86 376.99" stroke-dashoffset="-75.40" />
+    <!-- JS 16% = 60.32 -->
+    <circle cx="0" cy="0" r="60" fill="none" stroke="#4f46e5" stroke-width="16" stroke-dasharray="60.32 376.99" stroke-dashoffset="-143.26" />
+    <!-- PHP 14% = 52.78 -->
+    <circle cx="0" cy="0" r="60" fill="none" stroke="#9333ea" stroke-width="16" stroke-dasharray="52.78 376.99" stroke-dashoffset="-203.58" />
+    <!-- Bootstrap 12% = 45.24 -->
+    <circle cx="0" cy="0" r="60" fill="none" stroke="#a855f7" stroke-width="16" stroke-dasharray="45.24 376.99" stroke-dashoffset="-256.36" />
+    <!-- MySQL 11% = 41.47 -->
+    <circle cx="0" cy="0" r="60" fill="none" stroke="#0284c7" stroke-width="16" stroke-dasharray="41.47 376.99" stroke-dashoffset="-301.60" />
+    <!-- Python 9% = 33.93 -->
+    <circle cx="0" cy="0" r="60" fill="none" stroke="#db2777" stroke-width="16" stroke-dasharray="33.93 376.99" stroke-dashoffset="-343.07" />
+  </g>
+
+  <text x="114" y="167" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="24" font-weight="800" fill="#0f172a" text-anchor="middle">100%</text>
+  <text x="114" y="186" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#64748b" text-anchor="middle">7 Core Tools</text>
+
+  <!-- 7-item Legend -->
+  <g transform="translate(216, 70)">
+    <circle cx="6" cy="8" r="4.5" fill="#10b981" />
+    <text x="19" y="12" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#334155">HTML</text>
+    <text x="176" y="12" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#059669" text-anchor="end">20%</text>
+
+    <circle cx="6" cy="36" r="4.5" fill="#06b6d4" />
+    <text x="19" y="40" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#334155">CSS</text>
+    <text x="176" y="40" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#0891b2" text-anchor="end">18%</text>
+
+    <circle cx="6" cy="64" r="4.5" fill="#4f46e5" />
+    <text x="19" y="68" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#334155">JavaScript</text>
+    <text x="176" y="68" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#4f46e5" text-anchor="end">16%</text>
+
+    <circle cx="6" cy="92" r="4.5" fill="#9333ea" />
+    <text x="19" y="96" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#334155">PHP</text>
+    <text x="176" y="96" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#7e22ce" text-anchor="end">14%</text>
+
+    <circle cx="6" cy="120" r="4.5" fill="#a855f7" />
+    <text x="19" y="124" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#334155">Bootstrap</text>
+    <text x="176" y="124" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#9333ea" text-anchor="end">12%</text>
+
+    <circle cx="6" cy="148" r="4.5" fill="#0284c7" />
+    <text x="19" y="152" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#334155">MySQL</text>
+    <text x="176" y="152" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#0284c7" text-anchor="end">11%</text>
+
+    <circle cx="6" cy="176" r="4.5" fill="#db2777" />
+    <text x="19" y="180" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#334155">Python</text>
+    <text x="176" y="180" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#be185d" text-anchor="end">9%</text>
+  </g>
+</svg>
