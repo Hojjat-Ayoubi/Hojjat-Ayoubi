@@ -51,12 +51,12 @@
 
 <br /><br />
 
-<!-- Tech Stack Icons (Adaptive Dark / Light) -->
+<!-- Tech Stack Icons (Adaptive Dark / Light - commas encoded as %2C for srcset) -->
 <a href="https://github.com/Hojjat-Ayoubi">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=html,css,bootstrap,js,nodejs,php,mysql,python,git,github,vscode&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=html,css,bootstrap,js,nodejs,php,mysql,python,git,github,vscode&theme=light" />
-    <img src="https://skillicons.dev/icons?i=html,css,bootstrap,js,nodejs,php,mysql,python,git,github,vscode&theme=light" alt="Tech Stack Icons" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=html%2Ccss%2Cbootstrap%2Cjs%2Cnodejs%2Cphp%2Cmysql%2Cpython%2Cgit%2Cgithub%2Cvscode&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=html%2Ccss%2Cbootstrap%2Cjs%2Cnodejs%2Cphp%2Cmysql%2Cpython%2Cgit%2Cgithub%2Cvscode&theme=light" />
+    <img src="https://skillicons.dev/icons?i=html%2Ccss%2Cbootstrap%2Cjs%2Cnodejs%2Cphp%2Cmysql%2Cpython%2Cgit%2Cgithub%2Cvscode&theme=light" alt="Tech Stack Icons" />
   </picture>
 </a>
 
